@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+
+
+    <!-- Единая центральная иллюстрация -->
+    <ImageView
+        android:id="@+id/ivMainIllustration"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:scaleType="centerInside"
+        android:layout_marginBottom="32dp"
+        android:src="@drawable/first" /> <!-- ПУТЬ_К_ИКОНКЕ-->
+
+    <!-- Поле ввода имени -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="10dp"
+        android:background="@drawable/bg_cyan_line">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginEnd="12dp"
+            android:src="@drawable/ic_user_avatar" /> <!-- ПУТЬ_К_ИКОНКЕ: Иконка силуэта человека -->
+
+        <EditText
+            android:id="@+id/etLoginName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:hint="Имя"
+            android:text="Илья"
+            android:textColor="#000000"
+            android:textColorHint="#BDBDBD"
+            android:textSize="16sp"
+            android:inputType="textPersonName"/>
+    </LinearLayout>
+
+    <!-- Поле ввода пароля -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="28dp"
+        android:paddingBottom="10dp"
+        android:background="@drawable/bg_cyan_line">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginEnd="12dp"
+            android:src="@drawable/Lock" /> <!-- ПУТЬ_К_ИКОНКЕ: Иконка закрытого замка -->
+
+        <EditText
+            android:id="@+id/etLoginPassword"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="Пароль"
+            android:textColor="#000000"
+            android:textColorHint="#BDBDBD"
+            android:textSize="16sp"
+            android:inputType="textPassword"/>
+
+        <ImageView
+            android:id="@+id/ivPasswordVisibilityToggle"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_eye_show" /> <!-- ПУТЬ_К_ИКОНКЕ: Иконка глаза для показа пароля -->
+    </LinearLayout>
+
+    <!-- Пружина для прижатия кнопок к нижней части экрана -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Ссылка Зарегистрироваться -->
+    <TextView
+        android:id="@+id/tvRegistrationLink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="Зарегистрироваться"
+        android:textColor="#26C6DA"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Кнопка Авторизоваться -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSubmitAuthorization"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="Авторизоваться"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_rounded_cyan_btn"/>
+
+</LinearLayout>
